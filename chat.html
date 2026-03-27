@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="chat-screen">
+  <div class="chat-header">
+    <button onclick="goBack()">←</button>
+    <h3 id="chatName"></h3>
+  </div>
+
+  <div id="messages"></div>
+
+  <div class="input-box">
+    <input type="text" id="msg">
+    <button onclick="sendMessage()">Send</button>
+  </div>
+</div>
+
+<script type="module" src="script.js"></script>
+<script src="firebase.js"></script>
+</body>
+</html>
